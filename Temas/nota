@@ -1,0 +1,6 @@
+Las estructuras de datos en Python nos brindan una gran flexibilidad y
+potencia para almacenar y manipular datos en nuestros programas. 
+Las listas son útiles para colecciones ordenadas y mutables, 
+las tuplas para colecciones ordenadas e inmutables, 
+los diccionarios para almacenar pares clave-valor y 
+los conjuntos para colecciones no ordenadas de elementos únicos.

@@ -1,0 +1,13 @@
+¿Cuál es el resultado de la siguiente expresión en Python?
+
+(not True) or (False and True) 
+
+Grupo de elecciones de respuesta
+
+a) True
+
+b) False
+
+c) Error de sintaxis
+
+d) Ninguna de las anteriores
